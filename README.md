@@ -1,0 +1,2 @@
+# Resik-AI
+web
